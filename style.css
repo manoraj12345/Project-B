@@ -1,0 +1,193 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.custom-nav {
+  background: #111;
+}
+
+.hero-img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover; 
+  border-radius: 15px;
+}
+
+.hero-section {
+  padding: 100px 0;
+  background: linear-gradient(to right, #111, #444);
+  color: white;
+}
+
+
+
+.features-section {
+  padding: 60px 0;
+  background: black;
+}
+
+.feature-box {
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+}
+
+
+.about-section {
+  padding: 80px 0;
+  background:lightgrey;
+}
+
+.about-img {
+  width: 100%;
+  height: 450px;
+  object-fit: contain; 
+  border-radius: 100px; 
+}
+
+
+.stats-section {
+  background: #222;
+  color: white;
+  padding: 50px 0;
+}
+
+
+.sale-section {
+  padding: 80px 0;
+}
+
+.sale-card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.sale-card img {
+  width: 100%;
+  height: 450px;
+  object-fit: contain;
+  background: black;
+  padding: 10px;
+}
+
+.sale-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.offer-section {
+  padding: 80px 0;
+}
+
+.offer-card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.offer-card img {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  object-fit: contain;
+  background: black;
+  padding: 10px;
+}
+
+.offer-info {
+  padding: 15px;
+  text-align: center;
+}
+
+
+
+
+
+.branded-section {
+  padding: 80px 0;
+}
+
+.branded-card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.branded-card img {
+  width: 100%;
+  height: 450px;
+  display: flex;
+  object-fit: contain;
+  background: black;
+  padding: 10px;
+}
+
+.branded-info {
+  padding: 15px;
+  text-align: center;
+}
+
+
+
+.cta-section {
+  background: #111;
+  color: white;
+  padding: 60px 0;
+}
+
+
+
+
+.footer {
+  background: #000;
+  color: white;
+  padding: 40px 0;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+ 
+ 
+
+@media (max-width: 992px) {
+  .hero-img {
+    height: 280px;
+    margin-top: 20px;
+  }
+
+  .about-img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+  }
+
+  .hero-img {
+    height: 220px;
+  }
+
+  .about-img {
+    height: 200px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-img,
+  .about-img,
+  .product-card img {
+   height: 150px;
+  }
+}
